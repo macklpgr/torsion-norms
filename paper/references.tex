@@ -1,0 +1,83 @@
+\section*{Relation to integral specialization}
+Gillibert and Levin \cite[Theorem 2.4 and Remark 2.9]{GL}
+specialize torsion line bundles via Kummer torsors to obtain ideal
+classes over varying fields. Gillibert \cite[Theorems 1.1--1.2]{Gill}
+proves surjectivity results on integral models, including a torsion
+construction under capitulation and elliptic rank hypotheses.
+Gillibert and Wuthrich \cite[Theorem 5.1]{GW} identify a class map
+from elliptic descent with a logarithmic class group pairing.
+Here the field is fixed in advance. Corollary~\ref{cor:kummer} concerns
+the generic fibre only. We make no assertion about isogenies of Néron models.
+
+\section*{Verification}
+The accompanying Lean file checks the coefficient periods, the order
+bound, the expansion on natural representatives and two integer
+identities. The Python tests check examples. The geometric arguments,
+interpolation, simultaneous constructions and isogeny proof have no
+formal verification.
+
+\begin{thebibliography}{10}
+\small\raggedright
+\setlength{\itemsep}{4pt plus 1pt}
+\setlength{\parsep}{0pt}
+\bibitem{BJR}
+R. Brown, D. L. Johnson and E. F. Robertson,
+\href{https://groupoids.org.uk/pdffiles/non-abel-tensor.pdf}{\emph{Some computations of non-abelian tensor products of groups}},
+J. Algebra \textbf{111} (1987), 177--202.
+
+\bibitem{Das}
+A. Das,
+\href{https://arxiv.org/abs/2611.06193v1}{\emph{Rational torsion and ramification constraints on odd superelliptic Jacobians}},
+arXiv:2611.06193v1.
+
+\bibitem{Roots}
+R. de Jong,
+\href{https://arxiv.org/abs/0906.2112v3}{\emph{Symmetric roots and admissible pairing}},
+arXiv:0906.2112v3 (2012).
+
+\bibitem{Jong}
+R. de Jong,
+\href{https://arxiv.org/abs/0911.1271v2}{\emph{Local heights on Galois covers of the projective line}},
+arXiv:0911.1271v2 (2012).
+
+\bibitem{Gill}
+J. Gillibert,
+\href{https://arxiv.org/abs/math/0603185v3}{\emph{Invariants de classes. Exemples de non-annulation en dimension supérieure}},
+arXiv:math/0603185v3.
+
+\bibitem{GL}
+J. Gillibert and A. Levin,
+\href{https://arxiv.org/abs/1109.3723v2}{\emph{Pulling back torsion line bundles to ideal classes}},
+Math. Res. Lett. \textbf{19} (2012), 1171--1184.
+
+\bibitem{GW}
+J. Gillibert and C. Wuthrich,
+\href{https://arxiv.org/abs/1110.4232v1}{\emph{The class group pairing and $p$-descent on elliptic curves}},
+arXiv:1110.4232v1.
+
+\bibitem{AV}
+J. S. Milne,
+\href{https://www.jmilne.org/math/xnotes/AVs.pdf}{\emph{Abelian varieties}},
+in \emph{Arithmetic Geometry}, Springer, 1986, 103--150.
+2022 text.
+
+\bibitem{JV}
+J. S. Milne,
+\href{https://www.jmilne.org/math/xnotes/JVs.pdf}{\emph{Jacobian varieties}},
+in \emph{Arithmetic Geometry}, Springer, 1986, 167--212.
+2021 text.
+
+\bibitem{PS}
+B. Poonen and E. F. Schaefer,
+\href{https://math.mit.edu/~poonen/papers/descent.pdf}{\emph{Explicit descent for Jacobians of cyclic covers of the projective line}},
+J. Reine Angew. Math. \textbf{488} (1997), 141--188.
+
+\bibitem{Schoof}
+R. Schoof,
+\href{https://library.slmath.org/books/Book44/files/14schoof.pdf}{\emph{Computing Arakelov class groups}},
+MSRI Publications \textbf{44} (2008), 447--495.
+\bibitem{Kummer}
+The Stacks Project Authors,
+\href{https://stacks.math.columbia.edu/tag/03PK}{\emph{Kummer theory}},
+Tag 03PK.
+\end{thebibliography}

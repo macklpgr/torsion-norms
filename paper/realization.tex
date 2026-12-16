@@ -1,0 +1,189 @@
+\section{Prescribing the resultants}\label{sec:crt}
+The field of definition matters here. The factors used for the points
+may have coefficients in $K$, but their product must divide one
+squarefree polynomial over $\Q$.
+
+\begin{lem}\label{lem:crt}
+Fix $m\ge2$ and $r\ge1$. Given $u_i,v_{ij}\in K^\times$ for
+$1\le i\le r$ and $1\le i<j\le r$, one can choose a polynomial $f$
+as in Section~\ref{sec:fibres} with pairwise coprime monic factors
+$F_i\in K[x]$ satisfying
+\begin{equation}\label{eq:prescribe}
+ \Res(F_i,f/F_i)=u_i,\qquad \Res(F_i,F_j)=v_{ij}\quad(i<j).
+\end{equation}
+Each $F_i$ has a root in $K$, and $f$ has a root in $\overline{\Q}$ outside all their root sets.
+\end{lem}
+
+\begin{proof}
+We use the following elementary interpolation fact. Modulo a nonconstant
+monic $M\in\Q[x]$, any unit residue $U$ with $\deg U<\deg M$ has a monic
+squarefree representative of every degree $\deg M+e$, $e\ge1$.
+Take $U+M(x^e+c)$. A repeated root would be a critical point of
+$x^e+U/M$ with value $-c$, excluding only finitely many $c\in\Q$.
+
+Choose primitive elements $\alpha_i$ of $K/\Q$ with distinct minimal
+polynomials $M_i$, for instance by rational translation. Put
+$F_i=(x-\alpha_i)G_i$ with $G_i$ monic over $\Q$. Start with $G_1=1$.
+Having chosen $G_i$ for $i<j$, require $G_j\equiv1\bmod M_k$
+for all $k\ge j$ and impose
+\[
+ G_j\equiv1\pmod{G_i},\qquad
+ G_j(\alpha_i)=\frac{v_{ij}}{\Res(F_i,x-\alpha_j)}
+ \qquad (i<j).
+\]
+Each evaluation at $\alpha_i$ prescribes a unit residue modulo $M_i$,
+since evaluation identifies $\Q[x]/(M_i)$ with $K$, even if
+$K/\Q$ is not Galois. The nonconstant moduli are pairwise coprime
+by induction, and the denominators are nonzero. Use the Chinese remainder theorem
+and the interpolation fact to obtain $G_j$. Since $G_j$ takes the
+value one at every root of $G_i$, we have $\Res(G_i,G_j)=1$.
+Thus $\Res(F_i,G_j)=G_j(\alpha_i)$ for $i<j$, as required.
+
+Set $f_0=\prod_i M_iG_i$. To obtain $f=f_0H$, require
+\[
+ H\equiv1\pmod{G_i},\qquad
+ H(\alpha_i)=\frac{u_i}{\Res(F_i,f_0/F_i)} \quad(1\le i\le r).
+\]
+Again these prescribe a unit modulo $f_0$. Choose $H$ monic,
+squarefree and of sufficiently large degree to give $\deg f\equiv1\bmod m$.
+Its roots are unused, and $\Res(F_i,H)=H(\alpha_i)$ gives the diagonal
+conditions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+A class in $\Lin$ killed by $b\ge1$ is represented by $\ell(w)/b$ with
+$w\in K^\times$, since multiplying a representative by $b$ gives a
+principal vector. The class lies in $\Aka$ exactly when $b$ divides
+every finite valuation of $w$. For $\T$ we may take $w$ a unit.
+
+Put $b=m\gcd(2,m)$. Write the coefficients in \eqref{eq:coeff} as
+\mbox{$c_i=[\ell(w_i)/b]$} and \mbox{$c_{ij}=[\ell(w_{ij})/m]$}.
+In Lemma~\ref{lem:crt} choose
+\[
+  v_{ij}=w_{ij}^{-1},\qquad
+  u_i=\begin{cases}w_i^2 & m\text{ odd},\\
+                    w_i^{\,1-m} & m\text{ even}.\end{cases}
+\]
+Equation \eqref{eq:polar} now gives $c_{ij}$ directly.
+For odd $m$ we have
+\mbox{$(1-m)/m=1/m-1$}. For even $m$ we have
+\mbox{$(1-m)^2\equiv1\bmod 2m$}. Thus
+\eqref{eq:resultant} gives $q_D(R_{F_i})=c_i$ in both cases.
+
+Send $e_i$ to $R_{F_i}$. In any relation the coefficients on all
+roots must be equal modulo $m$. A root of $H$ has coefficient zero,
+so every coefficient vanishes, since the root sets of the $F_i$ are
+disjoint and nonempty. This proves injectivity even for composite $m$.
+By \eqref{eq:coeff} we have equality with $q$ on the whole group in
+$\Lin$. Since $q$ takes values in $\Aka$, all the resulting fibres
+have integral finite valuations.
+\end{proof}
+
+\newpage
+\section{Simultaneous realization}\label{sec:sim}
+\begin{thm}\label{thm:product}
+Let $B$ be any finite abelian group. There is a product $A/\Q$ of
+Jacobians with product theta bundle $D$ and an injection
+$i:B\hookrightarrow A(K)$ such that every quadratic map $q:B\to\Aka$
+has the form
+\[
+                   q=q_{\varphi^*D}\circ i,\qquad
+                   \varphi\in\operatorname{Aut}_{\Q}(A).
+\]
+Each bundle is symmetric and induces a principal polarization.
+For a single map, with $i$ allowed to depend on it, one Jacobian
+per distinct nontrivial invariant factor of $B$ suffices.
+\end{thm}
+
+\begin{proof}
+The trivial group is immediate. Write $B$ in invariant factors
+$m_1\mid\cdots\mid m_r$, omitting ones. For each distinct $d=m_i$
+let $\rho_d$ retain the coordinates with $d\mid m_j$ and reduce
+them modulo $d$, with target $B_d=(\Z/d\Z)^{\#\{j:d\mid m_j\}}$.
+The product of the $\rho_d$ is injective. Assign $a_i^2c_i$ and
+every $a_ia_jc_{ij}$ with $j>i$ to $d=m_i$. By \eqref{eq:coeff}
+their sum for each $d$ defines a quadratic map on $B_d$. This gives
+$q=\sum_d q_d\circ\rho_d$ and proves the single-map assertion by
+Theorem~\ref{thm:main}.
+
+By Section~\ref{sec:classes} the group of maps is finite.
+Choose generators $q_1,\ldots,q_s$, taking one zero map if necessary. For each $d$ apply Theorem~\ref{thm:main} to the map on
+$B_d^s$ given by $\sum_j q_{j,d}(x_j)$. The product over $d$ gives a variety
+$A_0$ with product theta bundle $D_0$. The $j$th copies of the maps
+$\rho_d$ give injections $p_j:B\to A_0(K)$ satisfying
+\[
+ q_{D_0}\Big(\sum_j p_j(x_j)\Big)=\sum_j q_j(x_j).
+\]
+In particular the distinct images are mutually orthogonal for the
+polar form.
+
+Take $A=A_0^{s+4}$ and $i(x)=(p_1(x),\ldots,p_s(x),0,0,0,0)$.
+Write the desired map as $\sum_j n_jq_j$ with all $n_j\ge1$ by
+adding periods. By the four-square theorem choose integers $a_{kj}$
+with $n_j=1+\sum_{k=1}^4a_{kj}^2$. The group automorphism over $\Q$
+\[
+      (P,U)\longmapsto (P,U+aP),\qquad
+      P\in A_0^s,\quad U\in A_0^4,
+\]
+has inverse obtained by negating the matrix $a$. On $i(x)$ the
+last four factors contribute $\sum_{k,j}a_{kj}^2q_j(x)$ by the
+displayed orthogonality. Pulling back the product bundle gives $q$.
+\end{proof}
+
+\begin{cor}[One fixed curve]\label{cor:fixed}
+Fix $K$, $m\ge2$ and $r\ge1$. Suppose $B$ is a direct summand of
+$E=(\Z/m\Z)^r$. There is one curve $C/\Q$ as in
+Theorem~\ref{thm:main} with Jacobian $J$ and one theta bundle $D$
+such that for every quadratic $q:B\to\Aka$ there is an injection
+$i_q:B\hookrightarrow J(K)$ with $q_D\circ i_q=q$.
+\end{cor}
+
+\begin{proof}
+Choose $j:B\hookrightarrow E$ and $\pi:E\to B$ with $\pi j=1_B$.
+Write $\mathcal Q$ for the finite set of these quadratic maps.
+Apply Theorem~\ref{thm:main} to the quadratic map
+\[
+ E^{\mathcal Q}\longrightarrow\Aka,\qquad
+ (x_q)_{q\in\mathcal Q}\longmapsto\sum_{q\in\mathcal Q}q(\pi x_q).
+\]
+The domain is a power of $\Z/m\Z$. To obtain $i_q$, send $b\in B$
+to $j(b)$ in the coordinate indexed by $q$ and to zero elsewhere,
+then apply the resulting injection. The value is $q(\pi j(b))=q(b)$.
+\end{proof}
+
+For example, $\Z/2\Z\oplus\Z/6\Z$ splits off $(\Z/6\Z)^2$ via
+$(x,y)\mapsto(3x,y)$ and reduction of the first coordinate modulo two.
+The embedding in Corollary~\ref{cor:fixed} may vary. A subgroup alone
+need not allow extension of every map. On $\Z/4\Z$, \eqref{eq:coeff}
+gives $2q(2)=8q(1)=0$, whereas a quadratic map on the subgroup
+$\langle2\rangle$ can take $2$ to a class of order four if $K$ has
+positive unit rank.
+
+\newpage
+\paragraph{Units and ideals.}
+For maps into $\T$, equality of classes gives a $K$-vector in each
+fibre with all finite norms one. If the unit rank is positive, a
+primitive vector of the log-unit lattice divided by $m\gcd(2,m)$
+gives a class of exactly that order. Use it as the coefficient
+on $\Z/m\Z$ to attain the bound in \eqref{eq:coeff}.
+
+Every quadratic map to $\Cl(K)$ also occurs after projection.
+For a coefficient killed by $b$ in \eqref{eq:coeff}, take a lift $c$
+through \eqref{eq:sequence}. Since $bc\in\T$ and multiplication by
+$b$ on $\T$ is surjective, there is a $t\in\T$ with $bt=bc$.
+Then $c-t$ is a lift killed by $b$.
+
+\paragraph{A nonzero mixed term in genus two.}
+Over $K=\Q(\sqrt{-5})$ take the curve
+\[
+ y^2=x(x-2)\big(x^3-2x^2+(x-1)/2\big).
+\]
+Write $f$ for the polynomial on the right. The cubic has discriminant
+$-53/4$ and \mbox{$f'(0)=f'(2)=1$}. Thus $q_D(R_0)=q_D(R_2)=0$, but
+\eqref{eq:polar} gives $q_D(R_0+R_2)=[-\ell(2)/2]$.
+Indeed, for $F=x(x-2)$ the resultant in \eqref{eq:resultant} is
+$-1/4$, giving $\ell(2)/2$, which differs by the principal vector
+$\ell(2)$. The representative $-\ell(2)/2$ gives the ideal
+$\mathfrak p=(2,1+\sqrt{-5})$ since $\mathfrak p^2=(2)$. This ideal is nonprincipal as
+$a^2+5b^2=2$ has no integral solution. Checking only the generators
+would miss the obstruction to choosing a vector of finite norms one.

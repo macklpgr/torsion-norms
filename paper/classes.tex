@@ -1,0 +1,73 @@
+\section{Metrized fibres and their coefficients}\label{sec:classes}
+Write $n_v=[K_v:\Q_{p(v)}]$, allowing $\Q_\infty=\R$, and use absolute
+values extending $|p|_p=p^{-1}$ and the usual archimedean modulus.
+At $v\mid p$, let $e_v$ be the ramification index and $\pi_v$ a
+uniformizer. Since $p$ is a unit times $\pi_v^{e_v}$, we have
+$\log|\pi_v|_v=-(\log p)/e_v$. The weights $n_v$ occur in the
+product formula, outside the logarithms.
+We work first in the group
+\[
+ \Lin=\left\{(x_v)\in\bigoplus_v\R:
+ \sum_v n_v x_v=0,\quad
+ x_v\in\Q\log|\pi_v|_v\ \text{for finite }v\right\}\big/\ell(K^\times)
+\]
+where the sum is over all places. Requiring integral multiples
+at the finite places defines the subgroup $\Aka$. With
+$\T=\{(x_v)_{v\mid\infty}:\sum n_vx_v=0\}/\ell_\infty(\OO_K^\times)$,
+we have the standard sequence \cite[Proposition 2.2]{Schoof}
+\begin{equation}\label{eq:sequence}
+ 0\longrightarrow\T\longrightarrow\Aka
+       \longrightarrow\Cl(K)\longrightarrow0 .
+\end{equation}
+For $x_v=a_v\log|\pi_v|_v$ the ideal on the right has exponent
+$-a_v$ at $v$, since the unit ball in this basis is
+$\pi_v^{-a_v}\OO_{K_v}$. Any ideal admits a degree-zero choice
+of archimedean coordinates. A principal ideal can be removed by a
+change of basis, unique up to a unit.
+
+\paragraph{Canonical norms.}
+For a rigidified symmetric line bundle $D$ on an abelian variety $A/K$,
+the theorem of the cube \cite[Corollaries 6.4--6.6]{AV} gives
+$[n]^*D\simeq D^{\otimes n^2}$ and makes
+\[
+ \BB(P,Q)=D(P+Q)\otimes D(P)^{-1}\otimes D(Q)^{-1}
+\]
+a biextension. Thus its fibres multiply in each variable, with
+the axes trivialized. All isomorphisms are normalized at the origin.
+Their compatibilities, including interchange and permutation of
+factors, follow by uniqueness, since invertible functions on powers
+of $A$ are constant.
+
+At each place, start with any continuous norm. Pull back by $[2]$
+and take the fourth root using the doubling isomorphism. On the
+compact space $A(K_v)$ this contracts the sup norm of log ratios
+by a factor of at most $1/4$. The unique fixed norm makes doubling
+isometric and gives the distinguished vector at zero norm one.
+Tensor products, duals and pullbacks by homomorphisms
+preserve these norms by uniqueness. In particular both laws of $\BB$
+are isometric, as is $\BB(P,P)\simeq D(P)^{\otimes2}$. For $P\in A(K)[n]$ with
+$n\ge1$, the multiplication isomorphism takes $z^{\otimes n^2}$
+to a scalar $u\in K^\times$, with $z$ as in Section~\ref{sec:intro}. Thus $(\log\|z\|_v)_v=\ell(u)/n^2$
+has finite support and weighted sum zero, giving $q_D(P)\in\Lin$
+compatibly with extension of the field. The laws give quadraticity
+with polar form the class of $\BB(P,Q)$.
+
+\paragraph{Coefficients.}
+For $B=\bigoplus_i\Z/m_i\Z$ and any abelian target, the general formula is
+\begin{equation}\label{eq:coeff}
+ q(a)=\sum_i a_i^2 c_i+\sum_{i<j}a_i a_j c_{ij},\quad
+ m_i\gcd(2,m_i)c_i=0,\quad \gcd(m_i,m_j)c_{ij}=0 .
+\end{equation}
+For the standard generators $e_i$ take $c_i=q(e_i)$ and
+$c_{ij}=b_q(e_i,e_j)$. Expand by biadditivity and use
+$m_i^2c_i=0$ and $m_i b_q(e_i,e_i)=2m_i c_i=0$.
+Conversely the displayed conditions give periodicity and the required
+identities. This is the classical computation for Whitehead's quadratic
+functor \cite[\S2, (12)--(13)]{BJR}.
+
+\paragraph{Finiteness.}
+For $b\ge1$ the $b$-torsion of $\Aka$ maps into the finite group
+$\Cl(K)[b]$ with kernel $\T[b]$, finite by the unit theorem. Thus
+\eqref{eq:coeff} gives only finitely many quadratic maps from a
+fixed finite group $B$ to $\Aka$. We will use this in
+Section~\ref{sec:sim}.
