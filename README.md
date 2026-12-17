@@ -2,9 +2,9 @@
 
 Mack Grenfell · 16 December 2026 · Unrefereed preprint
 
-[Read the eight-page paper](paper/heights.pdf) · [LaTeX source](paper/heights.tex) · [Examples](checks/local.py) · [Lean proofs](lean/HeightTorsion.lean) · [Replay report](lean/verified.txt)
+[Read the eight-page paper](paper/heights.pdf) · [LaTeX source](paper/heights.tex) · [Examples](checks/local.py) · [Lean proofs](lean/HeightTorsion.lean) · [Replay report](lean/verified.txt) · [Citation](#citation)
 
-## Authorship and review
+## Contributions and review
 
 This preprint is primarily AI-generated. OpenAI Codex developed the arguments, wrote the text and prepared the checks. Gemini Neon assisted with literature searches and critique of an earlier torsion argument. Mack Grenfell reports human checks of an earlier manuscript only. The present revision, including the resultant formula, its normalization, the interpolation argument and the single-Jacobian constructions, has had AI review only.
 
@@ -69,3 +69,15 @@ checker="$PWD/lean/check.py"
 ```
 
 The recorded run compiled the local module in an empty output directory with warnings treated as errors. All six axiom reports used only standard Lean axioms. The toolchain and prebuilt dependency objects are trusted.
+
+## Citation
+
+[Mack Grenfell](https://orcid.org/0009-0009-6690-5121) (contributor). *Canonical norms at torsion points on Jacobians*. Preprint, 2026. [GitHub release v1](https://github.com/macklpgr/torsion-norms/releases/tag/v1).
+
+The text is primarily AI-generated. The [citation file](CITATION.cff) lists names for contributor credit only.
+
+[Source and checks at `f8622d704d02`](https://github.com/macklpgr/torsion-norms/tree/f8622d704d026b4f034ac50b197055060dc9be9d) · [Original release PDF](https://github.com/macklpgr/torsion-norms/releases/download/v1/torsion-norms.pdf)
+
+SHA-256 of the release PDF
+
+`e999bfa35bc7a6a292fbb63e07e17b4e6468f34f71991080a3ca710b19dee32f`
