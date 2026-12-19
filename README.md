@@ -4,9 +4,11 @@ Mack Grenfell · 16 December 2026 · Unrefereed preprint
 
 [Read the eight-page paper](paper/heights.pdf) · [LaTeX source](paper/heights.tex) · [Examples](checks/local.py) · [Lean proofs](lean/HeightTorsion.lean) · [Replay report](lean/verified.txt) · [Citation](#citation)
 
+> **Review correction · 19 December 2026.** Mack Grenfell did not personally check the mathematical arguments in this or any earlier draft. The earlier README incorrectly reported human checks.
+
 ## Contributions and review
 
-This preprint is primarily AI-generated. OpenAI Codex developed the arguments, wrote the text and prepared the checks. Gemini Neon assisted with literature searches and critique of an earlier torsion argument. Mack Grenfell reports human checks of an earlier manuscript only. The present revision, including the resultant formula, its normalization, the interpolation argument and the single-Jacobian constructions, has had AI review only.
+This preprint is primarily AI-generated. OpenAI Codex developed the arguments, wrote the text and prepared the checks. Gemini Neon assisted with literature searches and critique of an earlier torsion argument. The present revision, including the resultant formula, its normalization, the interpolation argument and the single-Jacobian constructions, has had AI review only.
 
 ## Results
 
